@@ -1,0 +1,21 @@
+TWILIO A2P 10DLC SUBMISSION PACKET â€” SAFE CAST GLOBAL INCORPORATED / REVISION TO REVENUE
+=======================================================================================
+1. Legal Business Name : SafeCast Global Incorporated (DBA Revision to Revenue)
+2. Website             : https://revisiontorevenue.com
+3. Business Address    : 1709 Mission Blvd, Santa Rosa, CA 95409
+4. Primary Contact     : Jacob Earl Johnson | Jacob@revisiontorevenue.com | +15109277317
+5. Messaging Service   : MGb55b52815412a100b56e7b36987f6ca4 (Revision to Revenue Field T&M)
+6. Sender Number       : +17079405493 (PNdc16c373a3a970697093c2de1f5906d6)
+7. Use Case            : Account Notification / Customer Care
+8. Campaign Description:
+   Field foremen and specialty construction contractors initiate inbound SMS messages to log Time & Materials (T&M) extra work tickets and receive automated transactional replies containing jobsite Sign-on-Glass verification links, Change Order Request (COR) portal links, and account status alerts.
+9. Sample Message 1:
+   Revision to Revenue: T&M #1001 ($1,292.75) logged for Kaiser Santa Rosa (2 crew x 4.0h @ $135/hr). GC Sign-on-Glass link: https://fieldtm-engine.onrender.com/sign/8c2f6e0381. Reply STOP to opt out, HELP for help.
+10. Sample Message 2:
+   Revision to Revenue Command Portal: View and export your signed T&M tickets and CA Civil Code 8850 COR packets at https://fieldtm-engine.onrender.com/portal/sampletoken. Reply STOP to opt out.
+11. Opt-In Flow:
+   Messages are strictly conversational and user-initiated: field personnel text their jobsite T&M revision directly to +1 (707) 940-5493 or authorize their phone number inside their company Command Portal (https://revisiontorevenue.com), consenting to receive transactional ticket confirmation and Sign-on-Glass SMS replies.
+12. Opt-Out Message:
+   You have been opted out of Revision to Revenue SMS alerts and will receive no further messages. Reply START to re-subscribe.
+13. Help Message:
+   Revision to Revenue Field T&M Support: Text crew, hours & scope to log a ticket, or PORTAL for your dashboard. Support: Jacob@revisiontorevenue.com. Reply STOP to opt out.

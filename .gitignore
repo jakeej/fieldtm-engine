@@ -1,0 +1,15 @@
+﻿@
+.env
+*.db
+*.sqlite*
+__pycache__/
+*.pyc
+.venv/
+
+
+.env*
+go.ps1
+go_live_wizard.ps1
+wire_707.ps1
+*.ps1
+

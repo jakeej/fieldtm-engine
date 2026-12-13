@@ -1,0 +1,11 @@
+﻿fastapi
+uvicorn
+reportlab
+pillow
+pymupdf
+stripe
+requests
+python-dotenv
+python-multipart
+twilio
+pydantic
