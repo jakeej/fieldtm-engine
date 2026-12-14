@@ -336,7 +336,6 @@ def health():
         "time": datetime.now(timezone.utc).isoformat(),
     }
 
-@app.get("/terms", response_class=HTMLResponse)
 def legal_terms():
     return """<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
     <title>FieldTM | Terms of Service & SMS Privacy Policy</title></head>
@@ -1395,7 +1394,16 @@ def sms_optin_page():
       <p><strong>Opt-Out &amp; Support:</strong> Reply <strong>STOP</strong> at any time to unsubscribe. Reply <strong>HELP</strong> for assistance or email <a href="mailto:Jacob@revisiontorevenue.com">Jacob@revisiontorevenue.com</a>.</p>
       <hr>
       <p><a href="/privacy">Privacy Policy</a> | <a href="/terms">Terms &amp; Conditions</a></p>
-    </body></html>
+    
+        <div style="margin-top:16px;padding:14px;border:1px solid #334155;border-radius:8px;background:#0f172a;color:#e2e8f0;font-size:14px;line-height:1.5;">
+          <strong>Program Operator &amp; Consent Flows ? SafeCast Global Incorporated (DBA Revision to Revenue):</strong><br>
+          1. <strong>Foreman Direct Opt-In:</strong> Foremen text <code>START</code> to <strong>(707) 940-5493</strong> and reply <code>Y</code> to confirm double opt-in for T&amp;M ticket logging and shift roll-call alerts.<br>
+          2. <strong>Owner-Initiated Crew Enrollment (<code>ADD &lt;phone&gt;</code>):</strong> Authorized contractor admins may enroll an active field foreman by texting <code>ADD &lt;phone&gt;</code>; the foreman receives a single opt-in verification prompt and must reply <code>Y</code> before recurring alerts begin.<br>
+          3. <strong>Jobsite Sign-on-Glass Dispatch (<code>SEND &lt;GC_phone&gt;</code>):</strong> When a foreman submits an extra-work ticket and triggers <code>SEND &lt;GC_phone&gt;</code>, a one-time transactional Sign-on-Glass authorization link is dispatched to the designated General Contractor Superintendent for that specific ticket.<br>
+          Message frequency varies by jobsite activity. Msg &amp; data rates may apply. Reply <code>STOP</code> to opt out or <code>HELP</code> for support.
+        </div>
+
+</body></html>
     """
 
 @app.get("/privacy", response_class=HTMLResponse)
