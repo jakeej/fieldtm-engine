@@ -1,5 +1,6 @@
 import r2r_suite as _r2r_suite
-_r2r_suite.bootstrap()
+import r2r_enterprise as _r2r_ent
+_r2r_ent.bootstrap_enterprise()
 import os, re, io, csv, uuid, hmac, time, json, sqlite3, hashlib, base64
 from datetime import datetime, timezone
 import requests
@@ -84,6 +85,8 @@ def _r2r_image_reader(sig_val):
 
 app = FastAPI(title="FieldTM | Market-Ready Sign-on-Glass T&M & COR SaaS")
 app.add_middleware(_r2r_suite.BackboneSMSMiddleware)
+app.add_middleware(_r2r_ent.EnterpriseMiddleware)
+app.include_router(_r2r_ent.router)
 app.include_router(_r2r_suite.router)
 
 # ==============================================================================
