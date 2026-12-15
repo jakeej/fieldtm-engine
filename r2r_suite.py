@@ -99,7 +99,7 @@ async def _form(req: Request) -> dict[str, str]:
     return {k: (v[0].strip() if v else "") for k, v in q.items()}
 
 def _dbs() -> list[Path]:
-    s = {p.resolve() for p in APP_DIR.glob("*.db") if p.name != "r2r_tenants.db"}
+    s = {p.resolve() for d in (APP_DIR, PERSIST_ROOT if "PERSIST_ROOT" in globals() else ROOT) if d.exists() for p in d.glob("*.db") if p.name != "r2r_tenants.db"}
     tm = APP_DIR / "tm_engine.py"
     if tm.exists():
         for m in re.findall(r'["\']([\w\-]+\.db)["\']', tm.read_text(encoding="utf-8", errors="ignore")):

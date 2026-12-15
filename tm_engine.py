@@ -1,4 +1,6 @@
-﻿import os, re, io, csv, uuid, hmac, time, json, sqlite3, hashlib, base64
+import r2r_suite as _r2r_suite
+_r2r_suite.bootstrap()
+import os, re, io, csv, uuid, hmac, time, json, sqlite3, hashlib, base64
 from datetime import datetime, timezone
 import requests
 import stripe
@@ -81,6 +83,8 @@ def _r2r_image_reader(sig_val):
         return None
 
 app = FastAPI(title="FieldTM | Market-Ready Sign-on-Glass T&M & COR SaaS")
+app.add_middleware(_r2r_suite.BackboneSMSMiddleware)
+app.include_router(_r2r_suite.router)
 
 # ==============================================================================
 # DUAL-MODE DATABASE ADAPTER (POSTGRESQL IN PROD, SQLITE FALLBACK)
