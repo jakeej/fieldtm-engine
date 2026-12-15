@@ -19,3 +19,7 @@ wire_707.ps1
 
 *.bak*
 
+
+*.bak*
+r2r_data/
+
