@@ -1,4 +1,4 @@
-﻿@
+@
 .env
 *.db
 *.sqlite*
@@ -25,4 +25,4 @@ r2r_data/
 
 
 Launch_Kit/
-
+Master_Command_Kit/
